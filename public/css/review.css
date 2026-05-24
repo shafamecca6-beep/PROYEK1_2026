@@ -1,0 +1,271 @@
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+:root{
+  --rose:#c2717a;
+  --rose-light:#e8b4b8;
+  --rose-pale:#fdf4f5;
+  --rose-bg:#faf7f4;
+  --cream:#fefcfa;
+  --text:#2c1f22;
+  --muted:#7a6568;
+  --border:#e8dfe0;
+  --card:#ffffff;
+  --accent:#a85560;
+}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--rose-bg);
+  color:var(--text);
+  min-height:100vh;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar{
+  background:var(--cream);
+  border-bottom:1px solid var(--border);
+  padding:0 2rem;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  height:60px;
+}
+
+.nav-logo{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.5rem;
+  font-weight:600;
+  color:var(--accent);
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:1.5rem;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:var(--muted);
+  font-size:13px;
+  transition:.2s;
+}
+
+.nav-links a:hover{
+  color:var(--accent);
+}
+
+.nav-user{
+  display:flex;
+  align-items:center;
+  gap:.8rem;
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* ===== CART ===== */
+
+.cart-btn{
+  position:relative;
+  font-size:20px;
+}
+
+.cart-count{
+  position:absolute;
+  top:-8px;
+  right:-10px;
+  background:var(--accent);
+  color:#fff;
+  font-size:10px;
+  min-width:16px;
+  height:16px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* ===== BUTTON ===== */
+
+.btn-primary{
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  padding:10px 24px;
+  border-radius:6px;
+  font-size:13px;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.btn-primary:hover{
+  background:var(--rose);
+}
+
+.btn-outline{
+  background:none;
+  border:1px solid var(--accent);
+  color:var(--accent);
+  padding:9px 22px;
+  border-radius:6px;
+  font-size:13px;
+  text-decoration:none;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.btn-outline:hover{
+  background:var(--accent);
+  color:#fff;
+}
+
+.btn-sm{
+  padding:6px 16px;
+  font-size:12px;
+}
+
+.btn-logout{
+  background:none;
+  border:1px solid var(--border);
+  color:var(--muted);
+  padding:5px 14px;
+  border-radius:20px;
+  font-size:12px;
+  cursor:pointer;
+}
+
+.btn-logout:hover{
+  border-color:var(--rose);
+  color:var(--rose);
+}
+
+/* ===== REVIEW FORM ===== */
+
+.review-form-wrap{
+  max-width:550px;
+  margin:3rem auto;
+  padding:0 1rem;
+}
+
+.review-form-card{
+  background:var(--cream);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:2rem;
+}
+
+.review-form-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:2rem;
+  margin-bottom:.4rem;
+}
+
+.review-form-sub{
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:1.5rem;
+}
+
+/* ===== FORM ===== */
+
+.form-group{
+  margin-bottom:1rem;
+}
+
+.form-group label{
+  display:block;
+  font-size:12px;
+  color:var(--muted);
+  margin-bottom:6px;
+  letter-spacing:.05em;
+}
+
+textarea{
+  width:100%;
+  padding:12px 14px;
+  border:1px solid var(--border);
+  border-radius:8px;
+  font-size:13px;
+  resize:none;
+  outline:none;
+  background:var(--cream);
+}
+
+textarea:focus{
+  border-color:var(--rose);
+}
+
+.form-error{
+  color:#c0392b;
+  font-size:12px;
+  margin-top:.5rem;
+}
+
+/* ===== STAR ===== */
+
+.star-select{
+  display:flex;
+  gap:6px;
+}
+
+.star-select span{
+  font-size:1.8rem;
+  cursor:pointer;
+  color:#ddd;
+  transition:.2s;
+}
+
+.star-select span.active{
+  color:var(--rose);
+}
+
+/* ===== ACTIONS ===== */
+
+.form-actions{
+  display:flex;
+  justify-content:flex-end;
+  gap:.8rem;
+  margin-top:1.5rem;
+}
+
+/* ===== TOAST ===== */
+
+.toast{
+  position:fixed;
+  bottom:2rem;
+  left:50%;
+  transform:translateX(-50%) translateY(100px);
+  background:var(--text);
+  color:#fff;
+  padding:10px 20px;
+  border-radius:8px;
+  font-size:13px;
+  transition:transform .3s;
+}
+
+.toast.show{
+  transform:translateX(-50%) translateY(0);
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:600px){
+
+  .navbar{
+    padding:0 1rem;
+  }
+
+  .review-form-card{
+    padding:1.5rem;
+  }
+
+  .review-form-title{
+    font-size:1.6rem;
+  }
+
+}
